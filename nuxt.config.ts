@@ -6,7 +6,6 @@ export default defineNuxtConfig({
   runtimeConfig: {
     resendApiKey: '',       // NUXT_RESEND_API_KEY
     resendToEmail: '',      // NUXT_RESEND_TO_EMAIL
-    sanityApiToken: '',     // NUXT_SANITY_API_TOKEN
     public: {
       eventId: 'Raiders of the Lost Missile',
     },
